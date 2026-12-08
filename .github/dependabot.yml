@@ -7,3 +7,5 @@ updates:
       day: "sunday"
       time: "09:00"
       timezone: "America/New_York"
+    cooldown:
+      default-days: 7
